@@ -1,0 +1,39 @@
+nohup: ignoring input
+ * Serving Flask app 'myapp_lab5'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.20.227:5000
+[33mPress CTRL+C to quit[0m
+13.211.190.234 - - [30/Nov/2026 15:02:41] "[35m[1mPOST /records/ HTTP/1.1[0m" 201 -
+13.211.190.234 - - [30/Nov/2026 15:02:41] "GET /records/ HTTP/1.1" 200 -
+13.211.190.234 - - [30/Nov/2026 15:02:41] "[35m[1mPOST /records/ HTTP/1.1[0m" 201 -
+13.211.190.234 - - [30/Nov/2026 15:05:12] "[35m[1mPOST /records/Radiohead/albums/ HTTP/1.1[0m" 201 -
+13.211.190.234 - - [30/Nov/2026 15:05:12] "GET /records/ HTTP/1.1" 200 -
+13.211.190.234 - - [30/Nov/2026 15:05:13] "[35m[1mPOST /records/HamzaBand/albums/ HTTP/1.1[0m" 201 -
+13.211.190.234 - - [30/Nov/2026 15:05:13] "[33mPOST /records/NonExistentBand/albums/ HTTP/1.1[0m" 404 -
+13.211.190.234 - - [30/Nov/2026 15:06:28] "PUT /records/Muse/ HTTP/1.1" 200 -
+13.211.190.234 - - [30/Nov/2026 15:06:28] "GET /records/ HTTP/1.1" 200 -
+13.211.190.234 - - [30/Nov/2026 15:06:28] "PUT /records/HamzaBand/ HTTP/1.1" 200 -
+13.211.190.234 - - [30/Nov/2026 15:06:28] "[33mPUT /records/MissingBand/ HTTP/1.1[0m" 404 -
+13.211.190.234 - - [30/Nov/2026 15:07:41] "DELETE /records/Muse%20UK/ HTTP/1.1" 200 -
+13.211.190.234 - - [30/Nov/2026 15:07:41] "GET /records/ HTTP/1.1" 200 -
+13.211.190.234 - - [30/Nov/2026 15:07:41] "DELETE /records/HamzaBand%20Pro/ HTTP/1.1" 200 -
+13.211.190.234 - - [30/Nov/2026 15:07:41] "[33mDELETE /records/HamzaBand%20Pro/ HTTP/1.1[0m" 404 -
+13.211.190.234 - - [30/Nov/2026 15:09:15] "DELETE /records/Radiohead/OK%20Computer/Paranoid%20Android/ HTTP/1.1" 200 -
+13.211.190.234 - - [30/Nov/2026 15:09:15] "GET /records/ HTTP/1.1" 200 -
+13.211.190.234 - - [30/Nov/2026 15:10:10] "GET /records/Radiohead/links/ HTTP/1.1" 200 -
+13.211.190.234 - - [30/Nov/2026 15:12:24] "[31m[1mPOST /records/ HTTP/1.1[0m" 400 -
+13.211.190.234 - - [30/Nov/2026 15:12:24] "[31m[1mPOST /records/ HTTP/1.1[0m" 400 -
+13.211.190.234 - - [30/Nov/2026 15:12:24] "[33mPUT /records/NoSuchBand/ HTTP/1.1[0m" 404 -
+13.211.190.234 - - [30/Nov/2026 15:12:24] "[33mDELETE /records/NoSuchBand/ HTTP/1.1[0m" 404 -
+13.211.190.234 - - [30/Nov/2026 15:12:24] "[33mPOST /records/NoSuchBand/albums/ HTTP/1.1[0m" 404 -
+127.0.0.1 - - [30/Nov/2026 15:13:32] "GET /records/ HTTP/1.1" 200 -
+13.211.190.234 - - [30/Nov/2026 17:00:22] "[35m[1mPOST /records/ HTTP/1.1[0m" 201 -
+13.211.190.234 - - [30/Nov/2026 17:00:22] "GET /records/ HTTP/1.1" 200 -
+13.211.190.234 - - [30/Nov/2026 17:00:22] "[35m[1mPOST /records/ HTTP/1.1[0m" 201 -
+198.235.24.162 - - [30/Nov/2026 18:52:40] "[33mGET / HTTP/1.0[0m" 404 -
+204.76.203.40 - - [30/Nov/2026 19:09:12] "[33mCONNECT api.ipinfo.io:443 HTTP/1.1[0m" 404 -
+204.76.203.40 - - [30/Nov/2026 19:09:13] "[33mCONNECT icanhazip.com:443 HTTP/1.1[0m" 404 -
+205.210.31.133 - - [30/Nov/2026 19:16:11] "[33mGET / HTTP/1.1[0m" 404 -

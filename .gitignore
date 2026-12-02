@@ -1,0 +1,15 @@
+# Python virtual environment
+venv/
+flask_venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Local secrets and configuration
+.env
+instance/
+
+# Local databases and cache files
+*.sqlite
+*.db
