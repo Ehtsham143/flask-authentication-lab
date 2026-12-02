@@ -1,16 +1,17 @@
 # Flask API with Basic Authentication
 
-A learning project demonstrating a Flask route protected by HTTP Basic Authentication using environment variables.
+A Flask application demonstrating HTTP Basic Authentication protected by environment variables (`APP_USERNAME` and `APP_PASSWORD`).
 
-## Requirements
+## Endpoints
 
-- Python 3
-- Flask
+- `GET /` — Protected welcome endpoint
+- `GET /status` — Protected health/authentication check returning `{"status": "authenticated"}`
+- `GET /records` — Protected endpoint returning JSON records from `records.json`
 
-## Run
+## Setup and Run
 
-Set APP_USERNAME and APP_PASSWORD as environment variables, then run:
+Export credentials in your shell environment and start the Flask server:
 
+export APP_USERNAME="your-username"
+export APP_PASSWORD="your-password"
 python lab7_app.py
-
-The protected endpoint is /records.
