@@ -1,4 +1,4 @@
 [
-  {"id": 1, "title": "Cloud Lab 7 Record 1", "status": "verified"},
-  {"id": 2, "title": "Cloud Lab 7 Record 2", "status": "active"}
+  {"id": 1, "status": "verified", "title": "Cloud Lab 7 Record 1"},
+  {"id": 2, "status": "active", "title": "Cloud Lab 7 Record 2"}
 ]
